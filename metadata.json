@@ -1,0 +1,5 @@
+{
+  "name": "IoT Intrusion Detection System",
+  "description": "A dashboard that simulates a deep learning-based Intrusion Detection System (IDS) for IoT networks. It visualizes network traffic, detects anomalies, and uses Gemini to provide detailed threat analysis and mitigation strategies.",
+  "requestFramePermissions": []
+}
